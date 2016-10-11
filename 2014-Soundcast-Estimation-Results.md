@@ -1,5 +1,6 @@
 ## Tour Mode Choice Models
 - [Work Tour](https://github.com/psrc/travel-modeling/blob/master/estimation/work-tour-mode.ipynb)
+- [School Tour](https://github.com/psrc/travel-modeling/blob/master/estimation/school-tour-mode.ipynb)
 - [Escort Tour](https://github.com/psrc/travel-modeling/blob/master/estimation/escort-tour-mode.ipynb)
 - [Other Home-Based Tour](https://github.com/psrc/travel-modeling/blob/master/estimation/other-home-based-tour-mode.ipynb)
 - [Work-Based Subtour](https://github.com/psrc/travel-modeling/blob/master/estimation/work-based-subtour-mode.ipynb)
