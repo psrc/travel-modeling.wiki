@@ -2,7 +2,7 @@ March 3, 2026
 Travel Modeling Class 3
 Data for Modeling
 
-1. Core Idea: Travel Models Simulate Supply & Demand
+# 1. Core Idea: Travel Models Simulate Supply & Demand
 Travel demand models estimate how people travel based on:
 Demand (Why people travel)
 People travel because they need to do things, such as:
@@ -41,7 +41,7 @@ Supply–Demand Relationship
 •	Higher demand can create pressure to expand infrastructure.
 •	The system seeks equilibrium where supply and demand balance.
  
-2. What Data Goes Into a Travel Model?
+# 2. What Data Goes Into a Travel Model?
 Travel models combine:
 •	Demographics & land use
 •	Behavior
@@ -65,7 +65,7 @@ o	Weekday travel
 o	Peak travel periods
 o	Large-scale patterns (not small individual details)
  
-3. Geographic Units Used in Modeling
+# 3. Geographic Units Used in Modeling
 Travel models simplify geography into zones:
 Smallest to Largest:
 •	Building
@@ -90,7 +90,7 @@ o	Mostly used for calibration
 o	Broad planning scale
 o	district constants used to calibrate behavior such as workplace location for when too many workers are leaving Kitsap County, for instance
  
-4. Data Sources for Demand
+# 4. Data Sources for Demand
 Common data sources include:
 •	Decennial Census
 •	American Community Survey (ACS)
@@ -100,7 +100,7 @@ Common data sources include:
 •	Household travel surveys (national and usually locally collected) for model estimation and calibration
 These datasets provide socioeconomic and travel pattern inputs for modeling.
  
-Big Picture
+# Big Picture
 Travel demand models:
 •	Estimate how and why people travel
 •	Balance supply and demand
